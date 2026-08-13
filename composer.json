@@ -1,0 +1,9 @@
+{
+  "name": "tezcello/plain-skeleton",
+  "description": "Debian Trixie PHP8.4 Template Base",
+  "require": {
+    "php": "^8.4"
+  },
+  "config": {
+  }
+}

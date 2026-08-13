@@ -1,0 +1,12 @@
+
+defaults
+auth off
+tls off
+#logfile /var/www/html/logs/msmtp.log
+
+# mstp4dev
+account smtp
+host    fakesmtp
+port    25
+
+account default : smtp

@@ -1,2 +1,21 @@
-/cache/
-/config/development/
+
+/docker/mariadb/data/*
+!/docker/mariadb/data/.gitkeep
+/docker/smtp/data/*
+!/docker/smtp/data/.gitkeep
+/logs/*
+!"/logs/.gitkeep
+/docs/*
+!"/docs/.gitkeep
+/tmp/*
+!/tmp/.gitkeep
+
+# Personal IDE settings
+!/.idea/php.xml
+!/.idea/deployment.xml
+!/.idea/*.iml
+!/.idea/runConfigurations/
+!/.gitignore
+
+/misc/
+
