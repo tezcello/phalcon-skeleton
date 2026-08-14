@@ -1,8 +1,8 @@
 x-versions:
   php_ver: &php_ver "8.4"
-  php_img: &php_img "skeleton/phpfpm:stable"
+#  php_img: &php_img "skeleton/phpfpm:stable"
   nginx_ver: &nginx_ver "stable"
-  nginx_img: &nginx_img "skeleton/nginx:stable"
+#  nginx_img: &nginx_img "skeleton/nginx:stable"
   mariadb_img: &mariadb_img "mariadb:lts"
   mariadb_root_pswd: &mariadb_root_pswd "root"
   mariadb_database_name: &mariadb_database_name "template_db"
