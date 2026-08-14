@@ -10,6 +10,9 @@
 /tmp/*
 !/tmp/.gitkeep
 
+/vendor
+.env
+
 # Personal IDE settings
 !/.idea/php.xml
 !/.idea/deployment.xml
